@@ -1,0 +1,14 @@
+/Users/apple/RiderProjects/SolidPrinciple/SolidPrinciple/bin/Debug/net10.0/SolidPrinciple
+/Users/apple/RiderProjects/SolidPrinciple/SolidPrinciple/bin/Debug/net10.0/SolidPrinciple.deps.json
+/Users/apple/RiderProjects/SolidPrinciple/SolidPrinciple/bin/Debug/net10.0/SolidPrinciple.runtimeconfig.json
+/Users/apple/RiderProjects/SolidPrinciple/SolidPrinciple/bin/Debug/net10.0/SolidPrinciple.dll
+/Users/apple/RiderProjects/SolidPrinciple/SolidPrinciple/bin/Debug/net10.0/SolidPrinciple.pdb
+/Users/apple/RiderProjects/SolidPrinciple/SolidPrinciple/obj/Debug/net10.0/SolidPrinciple.GeneratedMSBuildEditorConfig.editorconfig
+/Users/apple/RiderProjects/SolidPrinciple/SolidPrinciple/obj/Debug/net10.0/SolidPrinciple.AssemblyInfoInputs.cache
+/Users/apple/RiderProjects/SolidPrinciple/SolidPrinciple/obj/Debug/net10.0/SolidPrinciple.AssemblyInfo.cs
+/Users/apple/RiderProjects/SolidPrinciple/SolidPrinciple/obj/Debug/net10.0/SolidPrinciple.csproj.CoreCompileInputs.cache
+/Users/apple/RiderProjects/SolidPrinciple/SolidPrinciple/obj/Debug/net10.0/SolidPrinciple.dll
+/Users/apple/RiderProjects/SolidPrinciple/SolidPrinciple/obj/Debug/net10.0/refint/SolidPrinciple.dll
+/Users/apple/RiderProjects/SolidPrinciple/SolidPrinciple/obj/Debug/net10.0/SolidPrinciple.pdb
+/Users/apple/RiderProjects/SolidPrinciple/SolidPrinciple/obj/Debug/net10.0/SolidPrinciple.genruntimeconfig.cache
+/Users/apple/RiderProjects/SolidPrinciple/SolidPrinciple/obj/Debug/net10.0/ref/SolidPrinciple.dll
